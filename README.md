@@ -30,7 +30,7 @@ Mình định hướng **Blue Team (SOC / DFIR)** và đang học dần từ n�
 <table>
   <tr>
     <td>🎓 <b>Trường</b></td>
-    <td>KMA HCMC · An toàn thông tin · 2025 – 2029</td>
+    <td>KMP · An toàn thông tin · 2025 – 2029</td>
   </tr>
   <tr>
     <td>🛡️ <b>Định hướng</b></td>
